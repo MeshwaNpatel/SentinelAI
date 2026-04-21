@@ -1,0 +1,56 @@
+Mass Casualty Incident (MCI) Triage Protocol
+Source: FEMA IS-100, START Triage System, SALT Triage, ACS COT Guidelines
+
+DEFINITION
+MCI: Any incident where patient load exceeds available resources. Activates when 3+ patients or when normal protocols insufficient.
+
+START TRIAGE ALGORITHM (Simple Triage And Rapid Treatment)
+Goal: Triage each patient in <30 seconds.
+
+STEP 1 — WALKING WOUNDED: 
+- Command all who can walk to move to a designated area → TAG GREEN (Minor/Delayed)
+- Do not spend time assessing ambulatory patients.
+
+STEP 2 — RESPIRATIONS:
+- Not breathing → Reposition airway.
+  - Still not breathing → TAG BLACK (Deceased/Expectant)
+  - Breathing resumes → TAG RED (Immediate)
+- Breathing present:
+  - >30 breaths/min → TAG RED
+  - ≤30 breaths/min → proceed to Step 3
+
+STEP 3 — PERFUSION (Radial pulse or capillary refill):
+- No radial pulse OR capillary refill >2 seconds → TAG RED + control hemorrhage
+- Radial pulse present → proceed to Step 4
+
+STEP 4 — MENTAL STATUS:
+- Cannot follow simple commands → TAG RED
+- Can follow simple commands → TAG YELLOW (Delayed)
+
+TRIAGE TAG CATEGORIES
+🔴 RED — IMMEDIATE: Life-threatening but survivable with immediate intervention. Treat first.
+🟡 YELLOW — DELAYED: Serious injuries, stable. Can wait 30–60 min without deterioration.
+🟢 GREEN — MINOR: "Walking wounded." Minor injuries. Self-care or bystander aid.
+⬛ BLACK — EXPECTANT/DECEASED: Unsurvivable injuries or no signs of life. Comfort only.
+
+TREATMENT AREA SETUP
+- Establish 4 zones: Rescue (hot), Treatment (warm), Transport, Command (cold).
+- Red treatment area: closest to transport, highest resource allocation.
+- Staging: Ambulances stage out of scene, called forward by Transport Officer.
+
+RESOURCE ALLOCATION COMMAND STRUCTURE
+- Incident Commander (IC): Overall coordination.
+- Medical Branch Director: All patient care operations.
+- Triage Group Supervisor: Tags and moves patients.
+- Treatment Group Supervisor: Manages red/yellow areas.
+- Transport Group Supervisor: Coordinates hospital destinations, tracks capacity.
+
+HOSPITAL NOTIFICATION
+- Early notification — call receiving hospitals with: number/severity of patients, mechanism of injury, ETA.
+- Distribute patients — avoid overwhelming single hospital.
+- Trauma centers for RED, community hospitals for GREEN/YELLOW.
+
+SPECIAL CONSIDERATIONS
+- Pediatric MCIs: JumpSTART algorithm — 15 breaths/min threshold, check pulse at brachial.
+- CBRNE events: Decontamination before treatment. Establish hot/warm/cold zones.
+- Secondary devices: In terrorist incidents, assume secondary device. Establish 300m perimeter.

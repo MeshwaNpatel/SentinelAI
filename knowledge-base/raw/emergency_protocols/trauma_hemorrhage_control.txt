@@ -1,0 +1,48 @@
+Trauma and Hemorrhage Control Protocol
+Source: TCCC (Tactical Combat Casualty Care), STOP THE BLEED Campaign (ACS), ATLS 10th Edition
+
+HEMORRHAGE CONTROL — THE #1 PREVENTABLE CAUSE OF TRAUMA DEATH
+
+XABCDE FRAMEWORK (Pre-hospital trauma sequence)
+X — EXSANGUINATING HEMORRHAGE: Control life-threatening bleeding FIRST.
+A — AIRWAY: Open airway, jaw thrust if spinal injury suspected.
+B — BREATHING: Seal open chest wounds, decompress tension pneumothorax.
+C — CIRCULATION: IV access, fluid resuscitation, tourniquet reassessment.
+D — DISABILITY: GCS, pupils, spinal protection.
+E — EXPOSE: Full body exam, prevent hypothermia (lethal triad).
+
+LIMB HEMORRHAGE — TOURNIQUET APPLICATION
+- Indication: Life-threatening extremity bleeding not controlled by direct pressure.
+- Apply 2–3 inches above wound (never on joint).
+- Tighten until bleeding stops — document time of application.
+- Do NOT remove once applied — hospital will assess.
+- Time limit: 2 hours maximum before ischemic damage.
+- CAT (Combat Application Tourniquet) or SOFT-T Wide preferred.
+
+JUNCTIONAL WOUNDS (groin, axilla, neck — tourniquet cannot reach)
+- Wound Packing: Pack wound tightly with hemostatic gauze (QuikClot, Celox).
+  * Use gloved finger to press gauze as deep as possible.
+  * Pack firmly — mild pressure for 3 minutes continuous.
+- Junctional Emergency Treatment (JET): Apply and inflate over wound.
+
+CHEST WOUNDS
+- Open pneumothorax (sucking chest wound): Apply vented chest seal both sides.
+- Tension pneumothorax: Needle decompression — 2nd intercostal space, midclavicular line.
+- Hemothorax: Chest tube by trained provider — 4th/5th ICS, anterior axillary line.
+
+TRAUMATIC BRAIN INJURY (TBI)
+- Maintain SpO2 >95%, systolic BP >90 mmHg (avoid hypotension).
+- Head of bed 30 degrees if no spinal precautions.
+- Avoid hyperthermia: target normothermia.
+- GCS ≤8: Consider airway protection (RSI).
+
+DAMAGE CONTROL RESUSCITATION
+- Permissive hypotension: Target SBP 80–90 (blunt), 50–60 (penetrating without TBI).
+- Massive Transfusion Protocol (MTP): 1:1:1 ratio (packed RBCs : FFP : platelets).
+- Tranexamic acid (TXA) within 3 hours of injury: 1g IV over 10 min, then 1g over 8 hours.
+- Calcium chloride/gluconate after transfusion to prevent hypocalcemia.
+
+DISPATCHER GUIDANCE TO BYSTANDERS
+- "Apply firm direct pressure with both hands — do not remove."
+- "If bleeding from an arm or leg, pack the wound with any clean cloth and press hard."
+- "Do not give food or water to the injured person."

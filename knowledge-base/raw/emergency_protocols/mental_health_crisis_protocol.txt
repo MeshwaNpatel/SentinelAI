@@ -1,0 +1,51 @@
+Mental Health Crisis and Suicide Intervention Protocol
+Source: SAMHSA Crisis Intervention Guidelines, CIT International, Zero Suicide Framework, 988 Suicide & Crisis Lifeline
+
+CRISIS RECOGNITION
+- Suicidal ideation: expressed intent, plan, means, timeline.
+- Self-harm: cutting, burning without suicidal intent.
+- Psychotic episode: hallucinations, delusions, disorganized behavior.
+- Excited delirium: extreme agitation, superhuman strength, hyperthermia — HIGH medical urgency.
+- Substance-induced crisis: altered mental status with unknown substance use.
+
+CIT (CRISIS INTERVENTION TEAM) DE-ESCALATION PROTOCOL
+APPROACH:
+- Identify yourself calmly. Non-threatening body language — side angle, hands visible, distance 6-8 feet.
+- One responder speaks; others stay back and quiet.
+- Lower your voice, slow your speech — match then reduce the person's emotional level.
+
+COMMUNICATION:
+- Use first name if known. Make eye contact but do not stare.
+- Active listening: "It sounds like you're going through a really hard time."
+- Do NOT argue, threaten, or minimize feelings.
+- Avoid crowding, sudden movements, or loud voices.
+- Ask direct questions: "Are you thinking about hurting yourself?"
+
+SAFETY ASSESSMENT (Columbia Protocol — C-SSRS):
+- Ideation: passive (wish to die) vs. active (plan, intent, means).
+- Plan: specific? timeline? access to means?
+- Behaviors: recent attempt, preparatory acts, rehearsals.
+- High risk: specific plan + means + recent attempt → involuntary hold.
+
+EXCITED DELIRIUM — MEDICAL EMERGENCY
+- Signs: hyperthermia, diaphoresis, tachycardia, extreme agitation, pain insensitivity, disrobing.
+- High mortality risk — do NOT restrain in prone position.
+- Request ALS/medical backup immediately.
+- Ketamine or midazolam IM for sedation only with medical authorization.
+- Continuous monitoring: SpO2, EtCO2, cardiac.
+
+MOBILE CRISIS TEAM RESPONSE
+- Co-responder model: mental health clinician + law enforcement.
+- Clinician leads de-escalation; law enforcement ensures scene safety.
+- Goal: Voluntary transport to crisis receiving center (not jail, not ED if avoidable).
+- Document: safety plan, follow-up appointment, emergency contacts.
+
+DISPATCHER GUIDANCE
+- Gather: Is caller safe? Are weapons present? Is person harming themselves now?
+- Request CIT-trained officer if available.
+- Mental health warmline if time allows: less acute than crisis but at risk.
+- Keep caller on line — provide active listening.
+
+DOCUMENTATION REQUIREMENTS
+- Time of contact, interventions, referrals, safety plan communicated.
+- Mandated reporting: imminent danger to self or others.

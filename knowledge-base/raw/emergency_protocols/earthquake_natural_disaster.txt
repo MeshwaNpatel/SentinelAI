@@ -1,0 +1,208 @@
+EARTHQUAKE AND NATURAL DISASTER RESPONSE PROTOCOL
+Source: FEMA IS-100, IS-200, IS-700 (NIMS), ICS (Incident Command System), USGS Earthquake Response Guidelines, CDC Emergency Preparedness
+Classification: Mass Casualty / Disaster Incident
+
+INITIAL EARTHQUAKE RESPONSE — FIRST 30 MINUTES
+Immediate Hazard Assessment:
+- Structural collapse risk (aftershocks expected — assume ongoing hazard)
+- Gas leaks (smell, hissing sounds) — do NOT ignite flames or create sparks
+- Electrical hazards — downed lines, exposed wiring in damaged structures
+- Fire hazards — ruptured gas mains, damaged electrical systems
+- Hazardous materials release — industrial facilities, storage tanks
+- Flooding — dam failure, tsunami (coastal areas), water main breaks
+- Unstable terrain — landslides, liquefaction zones
+
+Scene Size-Up Priorities:
+1. Ensure personal and responder safety first
+2. Assess overall damage scope (aerial reconnaissance if available)
+3. Identify number and location of victims (trapped vs. ambulatory)
+4. Identify secondary hazards before committing resources
+5. Establish Incident Command Post at safe distance from collapse zone
+
+INCIDENT COMMAND SYSTEM (ICS)
+Activate ICS immediately for significant incidents:
+Incident Commander (IC): Overall incident management
+Operations Section: Tactical operations (rescue, medical, fire)
+Planning Section: Situation status, resource tracking, documentation
+Logistics Section: Resources, facilities, services
+Finance/Admin Section: Costs, contracts, time tracking
+
+Unified Command: When multiple agencies respond (fire, police, EMS, public works, utilities)
+
+Initial ICS priorities (LCES):
+- Lookouts posted
+- Communication established
+- Escape routes identified
+- Safety zones defined
+
+SEARCH AND RESCUE OPERATIONS
+START Triage in Disaster: Rapid primary triage of all victims before transport
+(Reference: mass_casualty_incident_triage.txt for full START protocol)
+
+CERT (Community Emergency Response Team) Sieverts:
+- Lightly Trapped (surface): Can be rescued within minutes
+- Technically Trapped: Requires tools, may take hours
+- Deeply Buried: Requires heavy equipment, extended operations
+
+Rescue Priority Order:
+1. Lightly injured ambulatory survivors (self-rescue and buddy rescue)
+2. Identified live victims, lightly trapped, accessible
+3. Victims in life-threatening positions that are rescuable
+4. Deeply trapped victims (technical rescue teams)
+5. Deceased (documented and left for medical examiner)
+
+Void Space Identification:
+- Lean-to collapse: Void space on compression side
+- Pancake collapse: Less void space, survivability lower
+- V-shaped collapse: Voids at edges and corners
+- A-frame collapse: Void near center ridge
+
+Survival likelihood decreases significantly after 72 hours (rule of thumb: 24h = high survival, 72h = reduced, 120h+ = very low but documented survivors up to 17 days)
+
+TECHNICAL RESCUE OPERATIONS
+Urban Search and Rescue (USAR) Team Activation:
+- Declare mass rescue incident to EOC
+- Request FEMA USAR Task Force for major incidents
+- Local heavy rescue for moderate incidents
+
+Equipment considerations:
+- Search dogs (canine search teams)
+- Acoustic listening devices
+- Fiber optic cameras
+- Pneumatic lifting bags (up to 75 tons)
+- Hydraulic spreaders and cutters (jaws of life)
+- Shoring materials for unstable structures
+
+Responder Safety in Collapse:
+- Never enter unstable structure without shoring
+- Buddy system — minimum 2 rescuers
+- Maintain communication at all times
+- Establish collapse zone: 1.5× height of damaged structure = no-entry zone perimeter
+- Vibration cessation signal: All equipment stops, listen for survivors
+
+VICTIM EXTRACTION
+Spinal precautions: Apply to all trauma victims until evaluated
+Crush Syndrome protocol (extended entrapment > 1 hour):
+- IV access before extrication
+- Fluid pre-load: 1-1.5 L NS before release to prevent renal failure
+- Limbs in crush position may cause reperfusion injury on release
+- Tourniquet consideration for mangled extremities
+- Sodium bicarbonate to prevent metabolic acidosis
+- Monitor ECG for hyperkalemia (peaked T-waves → VT risk)
+
+Prolonged field care (> 4 hours transport):
+- Maintain airway, breathing
+- IV fluids, pain management
+- Wound care, splinting
+- Psychological first aid
+
+MASS CASUALTY MANAGEMENT
+Establish Casualty Collection Points (CCPs):
+- Upwind, uphill from hazards
+- Accessible to ambulances
+- Adjacent to triage area, separate from treatment areas
+
+Triage Tag System:
+BLACK: Deceased or unsurvivable injuries
+RED: Immediate — life-threatening but survivable with intervention
+YELLOW: Delayed — serious but stable, can wait 30-60 min
+GREEN: Minor — walking wounded, self-treat or minimal care
+
+Medical Branch under Operations:
+- Medical Group Supervisor
+- Triage Unit
+- Treatment Unit (Red, Yellow, Green sectors)
+- Transport Unit
+- Morgue Unit
+
+Hospital coordination:
+- Contact receiving hospitals early for capacity and specialty
+- Distribute patients — avoid overwhelming single facility
+- Pediatric patients to pediatric trauma center when possible
+
+UTILITY AND INFRASTRUCTURE HAZARDS
+Natural Gas:
+- Evacuate area immediately
+- No flames, sparks, electronics
+- Notify gas company — only they should shut off gas
+- Do NOT attempt to turn off gas at meter without training
+
+Electrical:
+- Treat all downed wires as energized
+- Call utility company
+- Keep 30-foot perimeter
+- Never drive over downed lines
+
+Water/Sewer:
+- Boil water advisory standard after major earthquake
+- Sewer lines may be compromised — avoid flushing system
+- Contamination of water supply possible
+
+COMMUNICATION AND COORDINATION
+Emergency Operations Center (EOC) Activation:
+- Notify city/county EOC for major incident
+- Request Mutual Aid per Interstate EMAC if overwhelmed
+- Activate Emergency Alert System (EAS) for public notifications
+- Coordinate with Red Cross, Salvation Army for mass care
+
+Documentation requirements:
+- Incident Action Plan (IAP) every 12-24 hours
+- Resource tracking (all deployed assets)
+- Casualty tracking (name, injury, destination)
+- Photo documentation of scene conditions
+
+SHELTER AND MASS CARE
+Emergency shelters: Schools, community centers, convention centers
+Special needs registry: Coordinate with local emergency management
+Pet-friendly shelters: Separate area for animals
+Medical needs shelter: For displaced patients requiring medical care
+Registration: Use disaster survivor database (FEMA)
+
+TSUNAMI WARNING (COASTAL EARTHQUAKE)
+All coastal earthquakes: Assume tsunami risk
+Immediate evacuation zones:
+- Pacific: Move inland minimum 2 miles or to designated high ground
+- Do NOT wait for official warning if ground shaking felt near coast
+- Motor vehicles: Only if traffic moving; else WALK to high ground
+- Do NOT return to coast until all-clear from authorities
+
+Tsunami arrival time:
+- Near-field: May arrive within minutes of shaking
+- Far-field: Hours of warning time possible
+
+PSYCHOLOGICAL FIRST AID (PFA)
+5 PFA Core Actions (SAMHSA):
+1. Contact and Engagement: Non-intrusive, compassionate contact
+2. Safety and Comfort: Ensure immediate safety, provide comfort
+3. Stabilization: Calm distressed survivors
+4. Information: Practical information about what happened, what to do
+5. Connection: Link survivors to social support and services
+
+Critical Incident Stress Management (CISM):
+- Defusing: Same-day, 45-min, small group post-incident
+- Debriefing: 24-72h post-incident, structured review
+- Individual peer support
+
+AFTERSHOCK MANAGEMENT
+Statistically expect:
+- Major aftershock (Richter = Main - 1.2) within days
+- Hundreds of smaller aftershocks for weeks/months
+- Aftershocks can trigger additional structural collapses
+
+Protocols:
+- All rescue operations pause during felt aftershock
+- Evacuate partially-collapsed structures if shaking occurs
+- Reassess structural stability after each significant aftershock
+
+DISPATCH AND RESOURCE MANAGEMENT
+Initial Dispatch Criteria for Reported Earthquake:
+- All available EMS, fire, heavy rescue in affected area
+- Notify hospital system trauma activation
+- Notify EOC for potential MCI
+- Request mutual aid from adjacent jurisdictions
+- Notify state emergency management
+
+Documentation for FEMA reimbursement:
+- All resources, personnel, hours logged
+- Damage assessment photographs
+- Expenditure tracking from incident onset

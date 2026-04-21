@@ -1,0 +1,45 @@
+Drowning and Water Rescue Protocol
+Source: WHO Drowning Prevention Guidelines, ILCOR 2021, USLA Open Water Lifesaving Manual
+
+DROWNING RECOGNITION
+- Active drowning: vertical in water, arms pressing down, head tilted back, mouth at water level — SILENT, 20-60 seconds until submersion.
+- Passive drowning: face-down, motionless at surface or submerged.
+- Distressed swimmer: waving, calling for help — more time to respond.
+
+RESCUE PRIORITY — REACH, THROW, ROW, GO
+1. REACH: Extend pole, rope, towel, clothing from shore — safest for rescuer.
+2. THROW: Throw flotation device (ring buoy, life jacket, cooler).
+3. ROW: Use boat/kayak/paddleboard.
+4. GO (last resort): Enter water with flotation device. NEVER go in without one.
+- Panicking drowning victim will climb rescuer and push them under. Approach from behind.
+
+SHALLOW WATER BLACKOUT (Hyperventilation + Breath-hold Diving)
+- Loss of consciousness underwater without prior distress signal.
+- Common in pools — requires vigilance at pool edge.
+- Rescue: Remove from water immediately, position lateral, CPR if no pulse/breathing.
+
+RESUSCITATION MODIFICATIONS FOR DROWNING
+- AIRWAY FIRST (unlike cardiac arrest): Give 5 initial rescue breaths before compressions.
+- Cervical spine: Do NOT routinely immobilize — only if diving, watercraft, or slide injury.
+- Water aspiration: DO NOT waste time attempting to remove water from lungs — ineffective.
+- CPR in water: Provide rescue breaths if able, chest compressions only on firm surface.
+- Cold water drowning: Do NOT declare death until "warm and dead" — hypothermia is protective.
+  * Resume resuscitation even after 30 min submersion in cold (<10°C) water.
+- SpO2 may read falsely high initially — reassess frequently.
+
+SECONDARY DROWNING / DELAYED PULMONARY EDEMA
+- Occurs 1–24 hours after near-drowning.
+- Symptoms: Cough, shortness of breath, chest tightness, altered consciousness.
+- Any submersion victim requiring resuscitation: Observe minimum 6–24 hours in hospital.
+
+DISPATCH PRIORITIES
+- Water entry confirmed: Dispatch water rescue unit + ALS + additional BLS.
+- Time since submersion: Critical for resuscitation decision.
+- Water temperature: Cold increases survival odds.
+- Scene safety: Current, depth, boats, debris.
+
+BYSTANDER INSTRUCTIONS FROM DISPATCHER
+- Do NOT enter the water without flotation aid.
+- Throw anything that floats — cooler, soccer ball, rope.
+- If victim reaches shore: lay flat, tilt head back, check breathing.
+- Begin CPR if not breathing: 30 compressions then 2 breaths.

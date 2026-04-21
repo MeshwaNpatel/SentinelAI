@@ -1,0 +1,45 @@
+Stroke and Neurological Emergency Protocol
+Source: AHA/ASA Stroke Guidelines 2019, Brain Attack Coalition, Joint Commission Primary Stroke Center
+
+STROKE RECOGNITION — BE-FAST / FAST
+B — BALANCE: Sudden loss of balance or coordination.
+E — EYES: Sudden vision changes, double vision, vision loss in one or both eyes.
+F — FACE drooping: Ask to smile — is one side drooping or numb?
+A — ARM weakness: Ask to raise both arms — does one drift downward?
+S — SPEECH difficulty: Slurred speech, inability to speak, strange words?
+T — TIME to call 911: ANY single symptom → activate stroke protocol immediately.
+
+TIME IS BRAIN: 1.9 million neurons die every minute of untreated stroke.
+Target: Door-to-CT 25 minutes | Door-to-needle (tPA) 60 minutes | Door-to-groin (thrombectomy) 90 minutes.
+
+EMS STROKE PROTOCOL
+- Cincinnati Pre-Hospital Stroke Scale: Facial droop + arm drift + speech = 72% sensitivity.
+- Los Angeles Prehospital Stroke Screen (LAPSS): Includes glucose check to rule out hypoglycemia mimics.
+- Oxygen: Only if SpO2 <94%. Avoid hyperoxia.
+- IV access: Attempt but do NOT delay transport.
+- Blood glucose: Target 140–180 mg/dL; treat hypoglycemia aggressively.
+- Pre-notification: Stroke alert to receiving hospital — gives 15-minute head start on CT/cath lab prep.
+- Transport to Comprehensive or Primary Stroke Center ONLY (not nearest hospital).
+
+HOSPITAL STROKE TEAM ACTIVATION CRITERIA
+- Sudden onset focal neurological deficit + symptom onset <4.5 hours.
+- NIHSS score documented on arrival.
+- Urgent non-contrast CT head to rule out hemorrhage before tPA.
+
+HEMORRHAGIC STROKE — ICH PROTOCOL
+- Do NOT give tPA if hemorrhage confirmed.
+- BP management: Target <140 mmHg systolic within 1 hour if >150.
+- Reverse anticoagulation if on anticoagulants (Vitamin K, PCC, protamine per agent).
+- Neurosurgery consult for large hematoma, cerebellar hemorrhage, or herniation.
+
+SEIZURE DURING STROKE
+- Lorazepam 0.1 mg/kg IV/IO (max 4 mg) — first line.
+- If no IV: midazolam 10 mg IM.
+- Levetiracetam 60 mg/kg IV for maintenance.
+- Protect airway, prevent injury, position lateral recovery.
+
+DISPATCHER INSTRUCTIONS
+- Keep patient lying down, head and shoulders slightly elevated.
+- Do NOT give food, water, or medications by mouth.
+- Note exact time symptoms began — critical for treatment eligibility.
+- Keep patient calm and warm — do not leave them alone.

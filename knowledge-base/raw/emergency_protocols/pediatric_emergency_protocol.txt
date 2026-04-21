@@ -1,0 +1,167 @@
+PEDIATRIC EMERGENCY PROTOCOL
+Source: American Academy of Pediatrics (AAP) PALS Guidelines 2020, PEPP (Pediatric Education for Prehospital Professionals)
+Classification: Life-Threatening Emergency
+
+PEDIATRIC ASSESSMENT TRIANGLE (PAT)
+Three-component rapid across-the-room assessment:
+1. Appearance (TICLS): Tone, Interactivity, Consolability, Look/gaze, Speech/cry
+2. Work of Breathing: Abnormal sounds, retractions, abnormal positioning, nasal flaring
+3. Circulation to Skin: Pallor, mottling, cyanosis
+
+PAT Patterns:
+- Stable: Normal appearance, normal breathing, normal color
+- Respiratory Distress: Abnormal appearance/breathing, normal color
+- Respiratory Failure: Abnormal appearance, greatly increased or absent breathing effort
+- Shock (compensated): Normal appearance, normal breathing, abnormal color
+- Shock (decompensated): Abnormal appearance, normal breathing, abnormal color
+- Cardiopulmonary Failure: Abnormal appearance, abnormal breathing, abnormal color
+
+PEDIATRIC VITAL SIGN NORMAL RANGES BY AGE
+Newborn (0-1 month): HR 100-160, RR 30-60, SBP 60-90 mmHg
+Infant (1-12 months): HR 100-160, RR 25-50, SBP 70-100 mmHg
+Toddler (1-3 years): HR 90-150, RR 20-30, SBP 80-110 mmHg
+Preschool (3-6 years): HR 80-140, RR 20-25, SBP 80-110 mmHg
+School age (6-12 years): HR 70-120, RR 15-20, SBP 90-120 mmHg
+Adolescent (12-18 years): HR 60-100, RR 12-20, SBP 100-130 mmHg
+
+WEIGHT ESTIMATION (Broselow Tape / Pediatric Formula)
+Weight (kg) = (Age in years + 4) × 2 (1-10 years)
+Use Broselow tape for more accurate weight-based dosing
+
+PEDIATRIC RESPIRATORY EMERGENCIES
+Croup (Laryngotracheobronchitis):
+- Barking cough, stridor, hoarseness, low-grade fever
+- Position of comfort, cool mist if available
+- Racemic epinephrine nebulized (0.05 mL/kg of 2.25% solution, max 0.5 mL)
+- Dexamethasone 0.6 mg/kg IM/PO (max 16 mg)
+- Transport immediately if severe stridor at rest
+
+Epiglottitis:
+- High fever, drooling, muffled voice, tripod positioning, toxic appearance
+- DO NOT examine throat, do NOT agitate child
+- Allow position of comfort, parent present
+- Immediate transport — airway may obstruct rapidly
+- Prepare for surgical airway in transport
+
+Bronchiolitis (Infants < 2 years):
+- Most commonly RSV; wheezing, tachypnea, retractions
+- Suction nares, supplemental oxygen for SpO2 < 92%
+- No proven benefit from bronchodilators in infants
+- Transport if respiratory rate > 60 or SpO2 < 90%
+
+Asthma Exacerbation:
+- Albuterol 0.15 mg/kg (min 2.5 mg) nebulized every 20 min × 3
+- Ipratropium 250-500 mcg nebulized with first/second dose
+- Methylprednisolone 2 mg/kg IV (max 60 mg) or prednisone 1-2 mg/kg PO
+- Heliox 70:30 for severe cases unresponsive to initial therapy
+- Magnesium sulfate 25-75 mg/kg IV (max 2g) for severe exacerbation
+
+PEDIATRIC CARDIAC ARREST — PALS
+Pediatric Chain of Survival:
+1. Prevention and early recognition
+2. Bystander CPR
+3. Rapid EMS response
+4. PALS and advanced life support
+5. Post-resuscitation care
+
+CPR Ratios:
+- 1 rescuer: 30 compressions : 2 breaths (same as adult)
+- 2 rescuers: 15 compressions : 2 breaths (pediatric-specific)
+
+Compression depth:
+- Infant: 1.5 inches (4 cm) or 1/3 AP diameter
+- Child: 2 inches (5 cm) or 1/3 AP diameter
+
+Compression rate: 100-120/min
+Compression technique:
+- Infant: 2-finger technique or 2-thumb encircling
+- Child: 1 or 2 hands based on child size
+
+Shockable Rhythms (VF/Pulseless VT):
+- Defibrillation: 2 J/kg initial, then 4 J/kg
+- AED with pediatric attenuation pads for < 8 years / < 25 kg
+
+Epinephrine: 0.01 mg/kg IV/IO (0.1 mL/kg of 1:10,000), repeat every 3-5 min
+Amiodarone (shock-refractory VF/pVT): 5 mg/kg IV/IO bolus
+
+PEDIATRIC SHOCK
+Recognition: Tachycardia is the primary compensatory response
+Hypotension is a late finding: BP < 70 + (2 × age in years) = 5th percentile
+
+Types and Treatment:
+Hypovolemic Shock:
+- Isotonic fluid bolus: 20 mL/kg IV/IO over 5-10 min
+- Reassess after each bolus
+- Blood products for hemorrhagic shock: 10-20 mL/kg PRBC
+
+Distributive (Septic) Shock:
+- Fluid: 20 mL/kg boluses, up to 60 mL/kg in first hour
+- Antibiotics within 1 hour: broad-spectrum coverage
+- Dopamine 5-20 mcg/kg/min (first-line vasopressor)
+- Norepinephrine for vasodilatory septic shock
+
+Obstructive Shock:
+- Tension pneumothorax: Needle decompression 2nd ICS MCL (14-18G)
+- Cardiac tamponade: Pericardiocentesis
+
+PEDIATRIC TRAUMA
+Anatomical Differences from Adults:
+- Larger head proportional to body (more head injuries)
+- Shorter, anterior airway
+- Abdominal organs less protected by ribs
+- Bones more flexible (internal injury without fracture possible)
+- Greater body surface area to mass (higher heat/fluid loss)
+
+C-spine Precautions:
+- Neutral alignment: pad under shoulders in young children (large occiput pushes head into flexion)
+- Maintain cervical stabilization throughout transport
+
+PRIMARY SURVEY (ABCDE) — Pediatric modifications:
+Airway: Jaw thrust preferred over head-tilt chin-lift in trauma
+Breathing: Count respirations for full 30 seconds
+Circulation: Assess skin perfusion (cap refill), pulse quality
+Disability: AVPU or Glasgow Coma Scale (modified for pediatrics)
+Exposure: Prevent hypothermia aggressively
+
+FEVER AND FEBRILE SEIZURE
+Febrile Seizure:
+- Simple: < 15 min, generalized, single episode in 24h
+- Complex: > 15 min, focal, multiple episodes
+- Protect from injury, position lateral
+- Antipyretics: Acetaminophen 15 mg/kg PO/PR or Ibuprofen 10 mg/kg PO
+- Benzodiazepine if > 5 min: Diazepam 0.5 mg/kg PR, Midazolam 0.2 mg/kg intranasal
+- Transport all first-time febrile seizures for evaluation
+
+ANAPHYLAXIS IN CHILDREN
+Epinephrine: 0.01 mg/kg IM anterolateral thigh (max 0.5 mg) — FIRST LINE
+Auto-injectors: EpiPen Jr (0.15 mg) for 15-30 kg; EpiPen (0.3 mg) for > 30 kg
+Diphenhydramine: 1-2 mg/kg IV/IM/PO (max 50 mg) — ADJUNCT ONLY
+Albuterol: 0.15-0.3 mg/kg nebulized for bronchospasm
+
+CHILD ABUSE INDICATORS (Mandatory Reporting)
+Suspicious injury patterns:
+- Bruising in non-mobile infants
+- Patterned bruises (belt, cord, hand)
+- Burns with clear demarcation lines (forced immersion)
+- Posterior rib fractures in infants
+- Multiple fractures at different healing stages
+- Subdural hematoma without adequate mechanism
+
+Document objectively, maintain professional demeanor
+Report to Child Protective Services per jurisdiction law
+Do NOT confront suspected perpetrator at scene
+
+TRANSPORT CONSIDERATIONS
+Pediatric patients: Parents/guardians should accompany if possible
+Temperature management critical — warm transport environment
+Continuous monitoring: SpO2, HR, RR, mental status changes
+Destination: Pediatric-capable facility or pediatric trauma center for major trauma
+
+DISPATCH PRIORITY CRITERIA
+Code 3 (Immediate) transport for:
+- Respiratory rate > 60 or < 10
+- SpO2 < 90% on oxygen
+- Unresponsive or altered mental status
+- Signs of shock unresponsive to fluids
+- Suspected child abuse with serious injury
+- Seizure lasting > 5 minutes

@@ -1,0 +1,170 @@
+ELECTRICAL INJURY AND LIGHTNING STRIKE PROTOCOL
+Source: NAEMSP (National Association of EMS Physicians), Advanced Trauma Life Support (ATLS), NFPA 70E Electrical Safety Standards
+Classification: High-Voltage: Critical Emergency; Low-Voltage: Variable Severity
+
+TYPES OF ELECTRICAL INJURY
+Low-Voltage (< 1,000 V AC): Household current (120V, 240V)
+- Most common type in residential settings
+- Can still cause cardiac arrest, especially with prolonged contact
+- Burns may appear minor while deep tissue damage is severe
+
+High-Voltage (> 1,000 V AC): Industrial/utility lines, tram/rail systems
+- Causes massive tissue destruction
+- Flash burns, arc burns, entry/exit wounds
+- Blunt trauma from muscle tetany and fall/throw
+
+Lightning Strike: 30 million volts, 30,000 amps for 1/1000 second
+- "Flashover" phenomenon: current flows over outside of body
+- Internal burns less severe than industrial high-voltage
+- Blast effect, keraunoparalysis (temporary paralysis), retinal damage
+
+Direct Current (DC): Battery, automotive
+- Causes single massive muscle contraction — victim thrown from source
+- Less likely to cause sustained contact
+
+Alternating Current (AC): Household/industrial
+- Causes tetanic muscle contractions — victim "locked on" to source
+- More dangerous for sustained exposure
+
+SCENE SAFETY — FIRST PRIORITY
+DO NOT approach until power is confirmed OFF:
+1. Call power company to disconnect power
+2. Assume all downed wires are live
+3. Danger zone around downed lines: Minimum 30 feet (10 meters)
+4. Step potential: Current travels through ground — approach with shuffling feet if must enter
+
+Step Potential Hazard:
+- Shuffle feet together (do not lift feet) when approaching downed wire zone
+- Current difference between feet can electrocute rescuers
+- Never drive vehicle over downed power lines
+- Wait for utility company if uncertain
+
+Lightning Scene Safety:
+- Lightning can strike same location repeatedly
+- Seek covered shelter; avoid isolated trees, open fields, hilltops
+- It is safe to touch lightning strike victims — they carry no residual charge
+
+Personal Protective Equipment (High-Voltage Response):
+- Rubber insulating gloves (minimum Class 2)
+- Non-conductive footwear
+- Do NOT use regular firefighting gloves — they are NOT electrically insulated
+
+INITIAL ASSESSMENT
+Primary Survey — ABCDE approach with electrical-specific considerations:
+
+Airway: Cervical spine precautions for high-voltage (muscle tetany can cause falls)
+Breathing: Respiratory arrest from paralysis of chest muscles (phrenic nerve)
+Circulation: Cardiac arrest most common cause of death; VF or asystole
+Disability: LOC, amnesia, confusion common; keraunoparalysis (lightning)
+Exposure: Identify entry and exit wounds; remove clothing/jewelry cautiously
+
+ELECTRICAL ENTRY AND EXIT WOUNDS
+Entry wound: Small, charred, punched-out appearance (deceiving — internal damage > external)
+Exit wound: Larger, explosive-appearing ("blowout")
+Arc burns: On flexor surfaces (cubital, popliteal fossae) — from electrical arc
+Flash burns: Superficial burns from heat of arc without direct conduction
+
+Internal damage assessment: Injury path between entry and exit wounds
+- Deep tissue necrosis along current path
+- Compartment syndrome
+- Myoglobinuria (rhabdomyolysis) → renal failure
+
+CARDIAC EFFECTS
+Most feared complication: Cardiac arrest (VF or asystole)
+- VF more common with AC current
+- Asystole more common with DC and lightning
+- Both respond to standard ACLS resuscitation
+
+Arrhythmias after successful resuscitation:
+- Sinus tachycardia (most common)
+- Bundle branch blocks
+- ST changes (myocardial injury)
+- Delayed arrhythmias can occur hours later
+
+ECG monitoring: Continuous monitoring × 24 hours if any cardiac symptoms/abnormal ECG
+
+RESUSCITATION
+Cardiac Arrest from Electrical Injury:
+- High-quality CPR per standard ACLS protocols
+- Electrical injury victims often young and healthy — prolonged resuscitation justified
+- Lightning strike: "Reverse triage" — prioritize apparently dead (pulseless) victims first, as those with vital signs more likely to survive without aggressive intervention
+
+Defibrillation: Standard protocol — 200J biphasic, 360J monophasic
+
+AIRWAY MANAGEMENT
+- Tetanic spasm may cause trismus (jaw clenching) — succinylcholine may be needed
+- Inhalation injury possible if arc/flash
+- Early intubation if facial/oral burns, stridor, or concern for airway edema
+- Cervical spine precautions until cleared
+
+FLUID RESUSCITATION
+Rhabdomyolysis protocol (high-voltage or significant muscle injury):
+Target urine output: 1-1.5 mL/kg/hr (higher than standard burn formula)
+Initial fluid: Normal saline 1-1.5 L/hr (adults)
+Urine alkalinization: Sodium bicarbonate 50 mEq per liter NS if myoglobinuria (dark urine)
+Monitor: Urine color, specific gravity, serum CK, BMP, urine myoglobin
+
+BURNS MANAGEMENT (Electrical)
+Do NOT use Parkland formula (underestimates internal injury extent)
+External burn appearance deceives — deep tissue damage far exceeds visible wound
+Wound care: Cover with clean dry dressings
+Tetanus prophylaxis: Required for significant electrical burns
+Fasciotomy: May be required for compartment syndrome
+
+NEUROLOGICAL EFFECTS
+Immediate: LOC, confusion, amnesia, seizures, paralysis
+Delayed (days-weeks): Memory loss, sleep disturbances, PTSD, peripheral neuropathy
+Spinal cord: Lightning-specific "keraunoparalysis" — transient paralysis, usually resolves
+
+OPHTHALMOLOGY AND EAR
+Eyes: Cataracts (delayed — may appear weeks to months later), corneal burns
+Ears: Tympanic membrane rupture from acoustic blast (lightning), hearing loss
+Document and refer for specialist evaluation
+
+LIGHTNING STRIKE SPECIFIC
+Mass casualty potential: Multiple victims possible
+Reverse triage: Resuscitate apparently dead first (unique to lightning)
+Keraunoparalysis: Up to 50% of victims; transient paralysis, paresthesias — resolves in hours
+Lichtenberg figures: Fernlike branching skin patterns (pathognomonic, non-painful)
+Safe to touch: No residual charge in victim — no rescuer electrocution risk
+
+PEDIATRIC CONSIDERATIONS
+Children more susceptible:
+- Mouth-to-wire contact (toddlers): Lip commissure burns — delayed labial artery bleed at 5-7 days
+- Parents must be warned about delayed hemorrhage risk
+- Lower body mass: More severe systemic effects per unit current
+
+MONITORING AND TRANSPORT
+All high-voltage patients: Transport to trauma center with burn capability
+Low-voltage with cardiac symptoms: ALS transport, cardiac monitoring
+Asymptomatic low-voltage: Transport for baseline ECG, creatinine, CK at minimum
+Lightning: All patients transport regardless of apparent symptom resolution — delayed effects common
+
+Continuous monitoring during transport:
+- Cardiac rhythm (12-lead if available)
+- SpO2
+- Urine output via Foley if available (rhabdomyolysis monitoring)
+- Level of consciousness (neuro changes)
+
+DISPATCH PRIORITY CRITERIA
+Code 3 (Immediate) for:
+- Any high-voltage electrical contact
+- Any cardiac arrest or arrhythmia
+- LOC or altered mental status
+- Lightning strike victim
+- Entry/exit burns present
+- Multiple victims (lightning)
+
+Resources to dispatch:
+- ALS unit minimum
+- Fire (hazmat / electrical hazard control)
+- Utility company notification (downed lines)
+- Trauma center notification for high-voltage
+
+ON-PHONE CALLER INSTRUCTIONS
+1. "Do NOT touch the victim — is the power confirmed OFF?"
+2. "Call the power company or have someone pull the breaker"
+3. "Do NOT use a wooden stick or other object to push them — this is a myth and can be dangerous"
+4. "Once power is confirmed off: Is the person breathing? Do they have a pulse?"
+5. "If no pulse: Begin CPR immediately — I will guide you"
+6. "Do not move them if they fell from height — spinal injury possible"

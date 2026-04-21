@@ -1,0 +1,217 @@
+BURNS AND THERMAL INJURY PROTOCOL
+Source: American Burn Association (ABA) Guidelines, Advanced Burn Life Support (ABLS) 2018, Emergency Nurses Association (ENA)
+Classification: Critical Emergency (Major Burns) / Urgent Emergency (Minor Burns)
+
+BURN CLASSIFICATION BY DEPTH
+Superficial (1st Degree):
+- Epidermis only; red, dry, painful; no blisters
+- Example: Sunburn, brief flash exposure
+- Heals in 3-5 days without scarring
+- NOT included in TBSA calculations
+
+Partial Thickness (2nd Degree) — Superficial Partial:
+- Epidermis + superficial dermis; blistering, moist, pink/red, very painful
+- Heals 7-14 days, minimal scarring
+- Included in TBSA calculations
+
+Partial Thickness (2nd Degree) — Deep Partial:
+- Extends deep into dermis; mottled white/red/pink, less painful (nerve damage)
+- Requires 14-21 days or skin grafting
+- Significant scarring risk
+- Included in TBSA calculations
+
+Full Thickness (3rd Degree):
+- Entire dermis destroyed; leathery, white, brown, or black; painless (nerve destruction)
+- Requires skin grafting; no spontaneous healing
+- Included in TBSA calculations
+
+Fourth Degree:
+- Extends through skin to subcutaneous tissue, muscle, bone
+- Severe scarring, amputation may be needed
+
+BURN SIZE ESTIMATION — TOTAL BODY SURFACE AREA (TBSA)
+
+Rule of Nines (Adult):
+- Head and neck: 9%
+- Each arm: 9%
+- Chest (anterior trunk): 18%
+- Back (posterior trunk): 18%
+- Each leg: 18%
+- Perineum/genitalia: 1%
+
+Rule of Nines (Pediatric modifications):
+- Head: 18% (infant) decreasing to 9% (adult)
+- Each leg: 14% (infant) increasing to 18% (adult)
+- Use Lund-Browder chart for precise pediatric calculations
+
+Palm Method: Patient's palm (fingers together) = approximately 1% TBSA
+Useful for irregular burns or patches
+
+CRITICAL BURN CRITERIA (ABA)
+Requires burn center transfer:
+- Partial thickness > 10% TBSA (adult), > 5% (pediatric)
+- Any full-thickness burn
+- Burns involving face, hands, feet, genitalia, perineum, or major joints
+- Electrical burns (including lightning)
+- Chemical burns
+- Inhalation injury
+- Circumferential burns of extremity or chest
+- Burns in patients with comorbidities (DM, immunocompromised, cardiac disease)
+- Burns in extremes of age (< 10 or > 50 years)
+- Associated trauma (fractures, blast injury)
+
+MAJOR BURN THRESHOLD
+Minor: < 10% TBSA partial thickness, no special area involvement, adult, healthy
+Moderate: 10-20% TBSA partial thickness (adult), or 5-10% partial (child)
+Major: > 20% TBSA partial thickness, full thickness any size, special areas, all above ABA criteria
+
+PRIMARY SURVEY — BURN PATIENTS (ABCDE)
+
+Airway (PRIORITY):
+Inhalation injury signs (any = immediate intubation consideration):
+- Facial burns, singed eyebrows/nasal hair
+- Soot in mouth/nose/throat
+- Hoarseness, stridor
+- Carbonaceous sputum
+- Burns in enclosed space
+- Altered mental status with fire exposure
+- Cough, wheezing
+
+Inhalation injury triad:
+1. Carbon monoxide poisoning
+2. Thermal injury to upper airway
+3. Chemical injury to lower airway
+
+Carbon Monoxide Poisoning:
+- CO affinity for hemoglobin 200× greater than oxygen
+- SpO2 unreliable (falsely normal on standard pulse oximetry)
+- Symptoms: Headache, confusion, cherry-red skin (late/rare), seizures, coma
+- Treatment: 100% O2 via non-rebreather mask immediately
+- COHgb > 25%: Consider hyperbaric oxygen therapy
+- Hyperbaric indications: LOC, neurological symptoms, COHgb > 25%, pregnancy
+
+Cyanide Poisoning (enclosed space fires with plastics/synthetics):
+- Concurrent with CO poisoning from burning synthetic materials
+- Lactic acidosis > 8 mmol/L, hemodynamic collapse despite O2
+- Treatment: Hydroxocobalamin 5g IV (adult); 70 mg/kg (pediatric)
+
+Airway edema timeline: Upper airway edema peaks 12-24 hours post-burn
+Intubation decision should be EARLY — edema causes impossible late intubation
+
+FLUID RESUSCITATION — PARKLAND FORMULA
+4 mL × weight (kg) × % TBSA burned = Total 24-hour fluid requirement (Lactated Ringer's preferred)
+
+Delivery schedule:
+- First 8 hours (from time of burn, NOT arrival): 50% of total volume
+- Next 16 hours: Remaining 50%
+
+Example: 70 kg adult with 40% TBSA burns:
+4 × 70 × 40 = 11,200 mL = 11.2 L in 24 hours
+- First 8 hours: 5,600 mL = 700 mL/hour
+- Next 16 hours: 5,600 mL = 350 mL/hour
+
+Adjusted Parkland (modified Brooke): 2 mL × kg × TBSA% — some institutions prefer
+Children: Add maintenance fluid to calculated resuscitation volume
+
+Target urine output:
+- Adult: 0.5-1.0 mL/kg/hr (30-50 mL/hr in 70kg adult)
+- Child: 1.0 mL/kg/hr
+- Titrate fluid rate up/down to achieve target
+
+Foley catheter: Mandatory for burns > 20% TBSA
+
+PAIN MANAGEMENT
+Partial thickness burns: Extremely painful
+IV morphine or fentanyl: Early administration, IV preferred in major burns
+Ketamine: 0.3-0.5 mg/kg IV for procedural pain (wound care)
+Anxiolytics: Midazolam 0.05 mg/kg IV for procedural anxiety
+Topical: Avoid early — interferes with accurate depth assessment
+
+WOUND CARE IN FIELD
+Do NOT apply:
+- Ice (causes vasoconstriction → increased depth)
+- Butter, toothpaste, home remedies (infection risk)
+- Adhesive bandages directly to burns
+- Tight circumferential dressings (edema → compartment syndrome)
+
+DO apply:
+- Cool (not cold) running water for 20 minutes if within 1 hour of injury for small burns
+- Dry, clean dressings (cling wrap is acceptable temporary covering)
+- Remove jewelry/watches (edema will make removal impossible later)
+- Remove clothing UNLESS stuck to wound (do NOT peel off adhered clothing)
+
+CHEMICAL BURNS
+Alkali burns (lye, cement): Progressive penetration — worse than acid
+Acid burns (hydrofluoric, sulfuric): More immediate damage
+Hydrofluoric Acid: Systemic hypocalcemia — calcium gluconate gel topical + IV
+
+Decontamination:
+- Brush off dry chemicals BEFORE water irrigation
+- Copious water irrigation: Minimum 20-30 minutes (acid/alkali), 60 minutes (HF acid)
+- Do NOT neutralize chemicals on skin
+- Remove all contaminated clothing (PPE for rescuers)
+- pH testing of wound area (target pH 7.0-7.4)
+
+ELECTRICAL BURNS
+Standard burn care protocols apply PLUS:
+- Monitor for rhabdomyolysis (higher urine output target: 1-1.5 mL/kg/hr)
+- Alkalize urine with sodium bicarbonate
+- Cardiac monitoring (see electrical_injury_protocol.txt)
+- Fasciotomy may be needed
+
+CIRCUMFERENTIAL BURNS
+Extremity: Monitor for compartment syndrome
+- Distal pulse check every hour
+- Escharotomy if loss of distal pulses
+
+Chest: May restrict breathing
+- Monitor respiratory compliance and effort
+- Chest escharotomy for restrictive circumferential burns
+
+Escharotomy: Surgical release through eschar to fascia along lateral lines — only by trained physician
+
+SPECIAL POPULATIONS
+Pediatric Burns:
+- Lower threshold for transport to burn center
+- Abuse consideration: Stocking/glove distribution, cigarette burns
+- Higher fluid requirement per kg
+
+Geriatric Burns:
+- Decreased physiologic reserve
+- Cardiovascular comorbidities complicate fluid resuscitation
+- Higher mortality at lower TBSA
+- Monitor for fluid overload
+
+Pregnancy:
+- Aggressive fluid resuscitation (fetus at risk with hypoperfusion)
+- Fetal monitoring when available
+- Obstetrical consultation early
+- Stress ulcer prophylaxis
+
+TRANSPORT DECISIONS
+Field stabilization before transport for major burns:
+- Secure airway (intubate early if any inhalation injury concern)
+- Two large-bore IVs (IO if access difficult)
+- Fluid resuscitation initiated
+- Monitor (cardiac, SpO2, ETCO2 if intubated)
+- Warming measures (major burns lose thermoregulation)
+
+Direct transport to Burn Center: Major burns, ABA criteria met
+General Trauma Center: Stabilize if burn center > 30 minutes farther
+Time-critical: Inhalation injury takes priority over burn wound care
+
+DISPATCH CRITERIA
+Code 3 (Immediate) for:
+- Burns > 10% TBSA any age
+- Any full-thickness burn
+- Facial/hand/foot/genital burns
+- Suspected inhalation injury
+- Chemical or electrical burns
+- Circumferential extremity or chest burns
+- Burns in children, elderly, or immunocompromised
+
+Resources:
+- ALS unit required for burns > 10% TBSA
+- Burn center notification for ABA criteria
+- Hazmat if chemical burn source ongoing
+- Fire department for scene control

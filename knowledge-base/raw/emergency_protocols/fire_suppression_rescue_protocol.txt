@@ -1,0 +1,46 @@
+Structure Fire Suppression and Rescue Protocol
+Source: NFPA 1710, NFPA 13, FEMA US Fire Administration Field Operations Guide
+
+INCIDENT SIZE-UP (First 60 seconds on scene)
+1. 360-DEGREE WALK-AROUND: Identify fire location, extent, exposures, entry/exit points.
+2. LIFE SAFETY ASSESSMENT: Visible victims, occupancy type, potential trapped persons.
+3. RESOURCES NEEDED: Call for additional alarms early — fires double in size every minute.
+4. WATER SUPPLY: Identify hydrant locations, establish water supply immediately.
+
+OPERATIONAL PRIORITIES — RECEO-VS
+1. RESCUE: Locate and remove all occupants before suppression if safely possible.
+2. EXPOSURES: Protect adjacent structures from fire spread.
+3. CONFINEMENT: Prevent fire from spreading within structure.
+4. EXTINGUISHMENT: Direct attack on fire.
+5. OVERHAUL: Check for hidden fire, prevent rekindling.
+6. VENTILATION: Coordinate with rescue — do not ventilate before rescue crews are in position.
+7. SALVAGE: Minimize property loss.
+
+BUILDING ENTRY AND SEARCH
+- Two-in/two-out rule: No interior attack with fewer than 4 firefighters on scene.
+- Primary search: Rapid, areas closest to fire first. Focus on bedrooms, bathrooms.
+- Secondary search: Systematic, after fire control. Every room confirmed clear.
+- Thermal imaging camera (TIC) mandatory for primary search in zero-visibility conditions.
+
+HAZARD-SPECIFIC PROTOCOLS
+SERVER ROOM / DATA CENTER FIRES:
+- Suppress with CO2 or clean agent (FM-200) — NOT water on energized electrical equipment.
+- De-energize power before water application if possible.
+- Risk of arc flash and electrocution — approach with extreme caution.
+- Lithium-ion battery fires require massive water cooling — may reignite hours later.
+
+HIGH-RISE FIRES (above 7th floor):
+- Evacuate 2 floors above and below fire floor.
+- Elevator capture — firefighter service mode only.
+- Standpipe operations: connect at 2 floors below fire floor.
+
+MAYDAY PROTOCOL (firefighter in distress)
+- Declare MAYDAY on radio: Name, Unit, Location, Air supply remaining.
+- Activate PASS device.
+- Command assigns Rapid Intervention Team (RIT) immediately.
+- All non-essential radio traffic ceases.
+
+DISPATCH CRITERIA (NFPA 1710)
+- Structure fire: 4 firefighters on scene within 4 minutes (90th percentile)
+- First company water on fire: within 8 minutes
+- Full first-alarm assignment: 15 firefighters within 8 minutes

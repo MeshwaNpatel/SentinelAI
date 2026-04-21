@@ -1,0 +1,55 @@
+Active Shooter / Hostile Event Response Protocol
+Source: DHS Run-Hide-Fight, ALERRT (Advanced Law Enforcement Rapid Response Training), FBI Active Shooter Guidelines
+
+CIVILIAN RESPONSE — RUN, HIDE, FIGHT
+
+RUN (Preferred — if safe exit route exists)
+- Evacuate immediately regardless of others' decisions.
+- Leave belongings behind.
+- Keep hands visible when encountering law enforcement.
+- Prevent others from entering the danger zone.
+- Call 911 when safe — provide: location, number of shooters, physical description, weapons observed, your location.
+
+HIDE (If evacuation not possible)
+- Get behind locked, solid doors. Barricade with heavy furniture.
+- Turn off lights, silence phones (not vibrate — turn fully off).
+- Stay away from doors and windows.
+- Do not hide in groups — spread out to avoid single point of failure.
+- Communicate silently via text — text 911 if available.
+
+FIGHT (Last resort — imminent threat, no escape)
+- Act aggressively and with commitment.
+- Use improvised weapons: fire extinguisher, furniture, hot liquids.
+- Coordinate with others — simultaneous attack from multiple positions.
+- Target attacker's ability to aim: strike, disarm, control weapon.
+
+LAW ENFORCEMENT FIRST RESPONDER PROTOCOL (ALERRT)
+- PRIMARY MISSION: Stop the killing. Contact team moves toward threat immediately.
+- Do NOT stop to treat casualties on initial approach.
+- Rescue Task Force (RTF): Law enforcement + EMS pairs extract and treat wounded once area is secured.
+- Warm zone treatment: EMS enters with armed escort to treat casualties.
+
+COMMAND POST REQUIREMENTS
+- Establish Unified Command: Law enforcement + Fire + EMS + Hospital liaison.
+- Staging area: 500+ meters from scene, out of line of sight.
+- Family reunification: Separate location from scene, assign personnel.
+
+DISPATCH PROTOCOL
+- Priority broadcast: Nature, location, number of victims reported.
+- Request: Multiple law enforcement units, EMS on standby, SWAT, negotiators if barricade.
+- Hospital notification: Activate mass casualty — mechanism gunshot wounds.
+
+THREAT STILL ACTIVE — EMS GUIDANCE
+- Do not enter hot zone without law enforcement escort.
+- Warm zone: Stop the bleed protocol — tourniquets, wound packing by law enforcement / bystanders.
+- Hemorrhage control kits positioned at perimeter for bystander use.
+
+CASUALTY CARE UNDER FIRE (TCCC Principles)
+- Return fire and take cover before treating.
+- Victims: Apply self-tourniquet if trained, move to cover.
+- Do not silhouette yourself while treating.
+
+AFTER INCIDENT
+- Scene remains a crime scene — preserve evidence.
+- All responders debriefed for CISM (Critical Incident Stress Management).
+- Family notifications handled by designated personnel only.

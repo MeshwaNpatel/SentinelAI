@@ -1,0 +1,162 @@
+CHOKING AND AIRWAY OBSTRUCTION PROTOCOL
+Source: American Heart Association BLS Guidelines 2020, American Red Cross, ILCOR 2021
+Classification: Life-Threatening Emergency — Airway Priority
+
+RECOGNITION OF CHOKING
+Partial Obstruction (Mild): Can cough, speak, breathe
+- Allow patient to cough — do NOT interfere
+- Monitor closely; be prepared to intervene if worsens
+- Encourage forceful coughing
+
+Complete Obstruction (Severe): Universal choking sign (hands to throat)
+- Cannot speak, cannot breathe, or only high-pitched sounds
+- Cannot cough effectively
+- Cyanosis developing
+- Clutching throat with both hands
+- Silent — no airflow sounds
+
+CONSCIOUS ADULT / CHILD (> 1 year)
+Step 1 — Confirm choking: "Are you choking? Can you speak?"
+Step 2 — Call for help / activate EMS immediately
+
+Abdominal Thrusts (Heimlich Maneuver):
+1. Stand behind victim, feet shoulder-width apart
+2. Place one foot forward between victim's feet for stability
+3. Make fist with dominant hand, thumb side inward
+4. Position fist against abdomen, just above navel and well below breastbone
+5. Grasp fist firmly with other hand
+6. Give rapid upward-inward thrusts (not sideways)
+7. Repeat until object expelled or victim becomes unconscious
+
+Modifications:
+- Pregnant patients: Chest thrusts instead of abdominal thrusts (hands on lower breastbone)
+- Obese patients (cannot wrap arms around): Chest thrusts
+- Self-administered (alone): Abdominal self-thrusts or thrust abdomen against hard edge (chair, counter)
+
+UNCONSCIOUS ADULT / CHILD
+If victim becomes unconscious:
+1. Lower victim to floor carefully, supporting head and neck
+2. Call 911 immediately
+3. Begin CPR — compressions only first
+4. Before giving rescue breaths: look in mouth for visible object
+5. If object visible: Remove it (finger sweep ONLY if visible — never blind sweep)
+6. Attempt 2 rescue breaths — if chest doesn't rise, reposition airway and retry
+7. Continue CPR cycle; check for objects with each set of compressions
+
+INFANT CHOKING (< 1 year)
+Never perform abdominal thrusts on infants (risk of abdominal organ injury)
+
+5 Back Blows + 5 Chest Thrusts Technique:
+Position 1 (Back Blows):
+1. Hold infant face-down on forearm, supporting head (below body level)
+2. Deliver 5 firm back blows with heel of hand between shoulder blades
+3. Each blow should be a distinct, forceful strike
+
+Position 2 (Chest Thrusts):
+1. Turn infant face-up on forearm, head lower than body
+2. Place 2 fingers on lower sternum (just below nipple line)
+3. Give 5 rapid downward chest thrusts
+
+Alternate 5 back blows and 5 chest thrusts until:
+- Object is expelled
+- Infant becomes unconscious
+
+Unconscious Infant:
+1. Call 911
+2. Start infant CPR
+3. Open airway, look for visible object before each rescue breath
+4. Remove only if clearly visible — no blind finger sweeps
+
+FOREIGN BODY AIRWAY OBSTRUCTION IN ELDERLY
+Higher risk: Dentures, large food pieces, diminished swallow reflex
+Modified Heimlich for frail elderly: Reduce force, ensure stability to prevent falls
+Check for dental prosthetics that may become dislodged
+
+NEAR-COMPLETE OBSTRUCTION WITH STRIDOR
+Stridor = high-pitched breathing sound = partial obstruction
+Medical causes: Croup, epiglottitis, anaphylaxis, abscess
+Trauma causes: Direct neck trauma, hematoma
+Treatment depends on cause — transport immediately
+Do NOT perform Heimlich for non-foreign body causes
+
+EMS ADVANCED AIRWAY MANAGEMENT
+Laryngoscopy and Direct Visualization:
+- Magill forceps for visible foreign body removal under direct visualization
+- Only attempt if trained and equipment available
+
+Supraglottic Airway (LMA/iGel):
+- May bypass obstruction distal to glottis
+- Useful when standard intubation impossible
+
+Endotracheal Intubation:
+- May push foreign body further distally (unintended advancement)
+- Use smallest appropriate tube to pass obstruction
+
+Cricothyrotomy (Surgical Airway):
+Indications: Complete upper airway obstruction, failed airway
+Needle Cricothyrotomy (temporary, < 30-45 min):
+1. Palpate cricothyroid membrane (between thyroid and cricoid cartilage)
+2. 14G angiocatheter at 45° caudal angle
+3. Aspirate air to confirm placement
+4. Attach BVM via 3.0 ET adapter
+5. Ventilate at 12-15 breaths/min
+
+Surgical Cricothyrotomy:
+1. Stabilize larynx with non-dominant hand
+2. Vertical skin incision, horizontal cricothyroid membrane incision
+3. Dilate opening, insert cuffed 6.0 ETT or tracheostomy tube
+4. Inflate cuff, confirm with BVM ventilation and bilateral breath sounds
+5. Secure tube and transport
+
+PEDIATRIC ADVANCED AIRWAY CONSIDERATIONS
+Needle Cricothyrotomy: Primary surgical airway for children < 12 years
+- 20G needle for infants, 18G for children
+- Higher compliance, but oxygenation only (not ventilation) for extended periods
+
+PREVENTION AND RISK FACTORS
+High-risk populations:
+- Children < 3 years: Small toys, coins, grapes, hot dogs, nuts, popcorn
+- Elderly: Meat, bread, medications
+- Neurological impairment: Stroke, dementia, Parkinson's, cerebral palsy
+- Altered consciousness: Alcohol/drug intoxication, sedation
+
+Prevention strategies:
+- Cut food into small pieces for children
+- Avoid round, hard foods for young children
+- Supervision during meals
+- Proper positioning when eating (upright)
+
+SPECIAL SCENARIO: PARTIAL EXPULSION
+If partial expulsion visible in oropharynx:
+- Patient may be able to speak but breathing is labored
+- Encourage coughing
+- Manual removal only if accessible without pushing deeper
+- Continue back blows and abdominal thrusts as needed
+- Transport immediately
+
+PATIENT ASSESSMENT AFTER SUCCESSFUL CLEARANCE
+- Evaluate for rib fractures, internal injury from Heimlich maneuver
+- Abdominal organ injury possible (splenic, hepatic laceration)
+- Document force used and number of compressions
+- Transport recommended for evaluation, especially after chest/abdominal thrusts
+- X-ray to ensure no residual foreign body if there is any doubt
+
+DISPATCH PROTOCOLS
+Code 3 (Immediate) criteria:
+- Complete choking in adult or child
+- Any choking in infant
+- Patient unconscious from choking
+- Suspected choking with stridor
+- Cyanosis or severe respiratory distress
+
+Resources required:
+- ALS unit (BLS + ALS for complete obstruction with unconsciousness)
+- Fire engine if available for additional manpower
+- Pediatric unit if infant
+
+On-phone instructions for callers:
+1. "Place the phone on speaker and stay with the patient"
+2. "Is the person able to speak or cough?" (assess severity)
+3. "Stand behind them and give hard upward thrusts below the rib cage"
+4. "If they collapse, start CPR immediately"
+5. "Do not leave them alone — I will stay on the line"

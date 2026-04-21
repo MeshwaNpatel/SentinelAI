@@ -1,0 +1,53 @@
+Motor Vehicle Accident (MVA) Response Protocol
+Source: PHTLS 9th Edition, NHTSA EMS Agenda, ACEP Emergency Care Guidelines
+
+SCENE SAFETY — FIRST PRIORITY
+1. Park at minimum 50 feet uphill/upstream, 100 feet if fire or fuel leak.
+2. Activate emergency lights — warn oncoming traffic.
+3. Request law enforcement for traffic control if not present.
+4. Identify hazards: fuel leak, downed power lines, unstable vehicles, fire.
+5. Downed power lines: 10-meter no-entry zone until utility confirms power off.
+
+VEHICLE STABILIZATION (before patient access)
+- Chock wheels on all sides. Do not rely on parking brake alone.
+- Broken glass: Cover patient with blanket before glass removal.
+- Airbag safety: Unexploded airbags — stay out of 5/10/20 inch deployment zones.
+- Step chocks or rescue struts for vehicles on side/roof.
+
+MECHANISM OF INJURY ASSESSMENT
+HIGH-ENERGY MECHANISMS (assume internal injury):
+- Speed >40 mph, intrusion >12 inches, ejection, rollover, same-vehicle fatality.
+- Motorcycle: Speed >20 mph or separation from motorcycle.
+- Pedestrian struck: >15 mph or thrown >10 feet.
+
+PATIENT EXTRICATION
+- RAPID EXTRICATION: Unstable scene, cardiac arrest, airway compromise — move immediately.
+- CONTROLLED EXTRICATION: Stable scene — full spinal precautions, KED/long board.
+- Manual spinal stabilization maintained throughout.
+
+MULTI-VEHICLE INCIDENT TRIAGE
+- Apply START triage immediately when ≥3 patients.
+- One rescuer triages, does not treat — moves to next patient.
+- Tag and move to treatment areas. Call for mutual aid early.
+
+SPINAL MOTION RESTRICTION (SMR) — EVIDENCE-BASED
+Apply full SMR (cervical collar + long board) for:
+- Altered mental status, intoxication, distracting painful injury.
+- Midline spinal tenderness, neurological deficit.
+- Mechanism + neck/back pain.
+
+EMS TREATMENT PRIORITIES
+- Airway: BVM before intubation if possible. Video laryngoscopy preferred.
+- Breathing: Two large-bore IVs en route. TXA within 3 hours of injury.
+- Hemorrhage: External tourniquet/wound packing. Pelvic binder for pelvic fractures.
+- Hypothermia prevention: Blankets, warm fluids.
+
+GOLDEN HOUR PRINCIPLE
+- Definitive surgical care within 60 minutes of injury for penetrating trauma.
+- Air transport for patients >30 minutes from Level I/II trauma center.
+- Communicate to trauma center: mechanism, vital signs, injuries suspected, ETA, interventions.
+
+PEDIATRIC MVA CONSIDERATIONS
+- Physiologic reserve masks shock until >30% blood loss.
+- Vital signs normal range: Age-appropriate Broselow tape.
+- Rear-facing car seats: Do not remove child from seat unless necessary.

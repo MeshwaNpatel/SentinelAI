@@ -1,0 +1,46 @@
+HAZMAT and Chemical Incident Response Protocol
+Source: NFPA 472, ERG (Emergency Response Guidebook) 2024, CHEMTREC, OSHA HAZWOPER
+
+HAZMAT ZONE ESTABLISHMENT (CRITICAL — DO BEFORE ANY APPROACH)
+- HOT ZONE (Exclusion): Immediately dangerous to life and health (IDLH). Entry: HAZMAT team only in Level A/B PPE.
+- WARM ZONE (Contamination Reduction): Decontamination corridor. Entry: Level B/C PPE.
+- COLD ZONE (Support): Command post, staging, clean EMS. No PPE required.
+
+INITIAL SCENE ASSESSMENT
+1. Approach from upwind, uphill, upstream.
+2. DO NOT enter scene until hazard identified and appropriate PPE donned.
+3. Use binoculars to read placards at safe distance.
+4. DOT placard number → ERG yellow/orange section for initial isolation distances.
+5. Call CHEMTREC: 1-800-424-9300 (24/7) for chemical-specific guidance.
+
+PPE LEVELS
+- Level A: Fully encapsulated suit + SCBA — highest protection, unknown atmospheres.
+- Level B: SCBA + splash protection suit — high respiratory risk, lower skin risk.
+- Level C: Air-purifying respirator (APR/PAPR) + splash suit — known contaminant, APR effective.
+- Level D: Standard work clothes — minimal risk, no respiratory hazard.
+
+DECONTAMINATION PROTOCOL
+1. Victim Self-Decontamination: Remove clothing (removes 80% of contamination). Move upwind.
+2. Gross Decon: Flush with large volumes of water 15–20 minutes for most chemicals.
+3. Secondary Decon: Soap and water scrub, rinse.
+4. Medical Monitoring: Responders and deconned patients checked.
+5. Never transport contaminated patient to hospital — decon first or hospital goes into lockdown.
+
+CHEMICAL-SPECIFIC PROTOCOLS
+NERVE AGENTS / ORGANOPHOSPHATE POISONING (SLUDGE symptoms):
+- Salivation, Lacrimation, Urination, Defecation, GI distress, Emesis.
+- Antidote: Atropine 2–6 mg IV q5-10min until secretions dry. Pralidoxime 1-2g IV.
+
+CYANIDE POISONING (smell of bitter almonds, rapid unconsciousness):
+- Antidote: Hydroxocobalamin (Cyanokit) 5g IV over 15 minutes.
+- Alternatively: Sodium thiosulfate 12.5g IV if hydroxocobalamin unavailable.
+
+CARBON MONOXIDE:
+- 100% O2 via non-rebreather mask. HBO (hyperbaric oxygen) if available for severe cases.
+- Target carboxyhemoglobin <5% before discharge.
+
+DISPATCHER GUIDANCE
+- Identify substance if possible (placards, shipping documents, MSDS).
+- Keep all bystanders minimum 300m upwind.
+- Do NOT allow anyone to re-enter contaminated area.
+- Request HAZMAT team, additional EMS, and notify nearest hospital.

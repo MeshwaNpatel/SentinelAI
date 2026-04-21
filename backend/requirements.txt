@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+reportlab
+boto3
+botocore
+python-dotenv
+requests
+httpx[http2]
